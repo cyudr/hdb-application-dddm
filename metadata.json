@@ -1,0 +1,6 @@
+{
+  "name": "SG Park Evolution Hub - Singapore Parks & Weather",
+  "description": "Seamlessly toggle between the Classic (v1) and Improved (v2) Singapore Parks Weather & Companion applications with live Singapore meteorological feeds, carpark vacancy, and side-by-side comparison.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
